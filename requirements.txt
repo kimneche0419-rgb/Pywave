@@ -1,0 +1,4 @@
+google-generativeai
+tkinterweb
+duckduckgo-search
+python-dotenv
